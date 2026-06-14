@@ -1,0 +1,7 @@
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+results/**
+notebooks/results/**
